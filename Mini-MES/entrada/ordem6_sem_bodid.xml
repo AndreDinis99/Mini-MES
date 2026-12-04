@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- TESTE 6: falta o <BODID>. Descendants("BODID").First() não encontra nada. -->
+<SyncProductionOrder>
+    <ApplicationArea>
+    </ApplicationArea>
+    <DataArea>
+        <ProductionOrder>
+            <ProductionOrderHeader>
+                <DocumentID>
+                    <ID>SFC001239</ID>
+                </DocumentID>
+                <ItemID>
+                    <ID>CU-WIRE-0.5MM</ID>
+                </ItemID>
+                <Quantity unitCode="M">5000</Quantity>
+            </ProductionOrderHeader>
+        </ProductionOrder>
+    </DataArea>
+</SyncProductionOrder>

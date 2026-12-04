@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- TESTE 4: falta o bloco <ItemID>. header.Element("ItemID") devolve null. -->
+<SyncProductionOrder>
+    <ApplicationArea>
+        <BODID>abc-004</BODID>
+    </ApplicationArea>
+    <DataArea>
+        <ProductionOrder>
+            <ProductionOrderHeader>
+                <DocumentID>
+                    <ID>SFC001237</ID>
+                </DocumentID>
+                <Quantity unitCode="M">5000</Quantity>
+            </ProductionOrderHeader>
+        </ProductionOrder>
+    </DataArea>
+</SyncProductionOrder>

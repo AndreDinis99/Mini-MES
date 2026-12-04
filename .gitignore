@@ -1,0 +1,11 @@
+# Pastas geradas pelo Visual Studio / .NET (recriadas em cada build)
+.vs/
+bin/
+obj/
+
+# Ficheiros de configuração pessoais do Visual Studio
+*.user
+*.suo
+
+# Logs (para quando adicionarmos o Serilog)
+logs/

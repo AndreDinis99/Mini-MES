@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- TESTE 3: a quantidade não é um número. O decimal.Parse falha. -->
+<SyncProductionOrder>
+    <ApplicationArea>
+        <BODID>abc-003</BODID>
+    </ApplicationArea>
+    <DataArea>
+        <ProductionOrder>
+            <ProductionOrderHeader>
+                <DocumentID>
+                    <ID>SFC001236</ID>
+                </DocumentID>
+                <ItemID>
+                    <ID>CU-WIRE-0.5MM</ID>
+                </ItemID>
+                <Quantity unitCode="M">abc</Quantity>
+            </ProductionOrderHeader>
+        </ProductionOrder>
+    </DataArea>
+</SyncProductionOrder>

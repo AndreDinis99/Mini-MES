@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- TESTE 5: falta o atributo unitCode em <Quantity>. .Attribute("unitCode") devolve null. -->
+<SyncProductionOrder>
+    <ApplicationArea>
+        <BODID>abc-005</BODID>
+    </ApplicationArea>
+    <DataArea>
+        <ProductionOrder>
+            <ProductionOrderHeader>
+                <DocumentID>
+                    <ID>SFC001238</ID>
+                </DocumentID>
+                <ItemID>
+                    <ID>CU-WIRE-0.5MM</ID>
+                </ItemID>
+                <Quantity>5000</Quantity>
+            </ProductionOrderHeader>
+        </ProductionOrder>
+    </DataArea>
+</SyncProductionOrder>

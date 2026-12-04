@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- TESTE 7: XML mal formado. </DocumentIDD> não fecha <DocumentID>. O XDocument.Load falha. -->
+<SyncProductionOrder>
+    <ApplicationArea>
+        <BODID>abc-007</BODID>
+    </ApplicationArea>
+    <DataArea>
+        <ProductionOrder>
+            <ProductionOrderHeader>
+                <DocumentID>
+                    <ID>SFC001240</ID>
+                </DocumentIDD>
+                <ItemID>
+                    <ID>CU-WIRE-0.5MM</ID>
+                </ItemID>
+                <Quantity unitCode="M">5000</Quantity>
+            </ProductionOrderHeader>
+        </ProductionOrder>
+    </DataArea>
+</SyncProductionOrder>

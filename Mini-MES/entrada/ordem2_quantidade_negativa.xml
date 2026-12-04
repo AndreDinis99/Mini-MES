@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- TESTE 2: quantidade negativa. Falha na regra de negócio (Quantidade <= 0). -->
+<SyncProductionOrder>
+    <ApplicationArea>
+        <BODID>abc-002</BODID>
+    </ApplicationArea>
+    <DataArea>
+        <ProductionOrder>
+            <ProductionOrderHeader>
+                <DocumentID>
+                    <ID>SFC001235</ID>
+                </DocumentID>
+                <ItemID>
+                    <ID>CU-WIRE-0.5MM</ID>
+                </ItemID>
+                <Quantity unitCode="M">-100</Quantity>
+            </ProductionOrderHeader>
+        </ProductionOrder>
+    </DataArea>
+</SyncProductionOrder>
