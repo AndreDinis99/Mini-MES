@@ -2,5 +2,8 @@
   <Folder Name="/Itens de Solução/">
     <File Path="README.md" />
   </Folder>
+  <Folder Name="/sql-treino/">
+    <File Path="sql-treino/01-criar-tabelas.sql" />
+  </Folder>
   <Project Path="Mini-MES/Mini-MES.csproj" />
 </Solution>

@@ -244,9 +244,7 @@ static class LeitorBod
             // TryParse tenta converter e devolve true/false, SEM lançar
             // exceção (ao contrário de decimal.Parse).
             //
-            // CultureInfo.InvariantCulture: os BODs usam sempre "." como
-            // separador decimal (ex.: "5000.5"). Sem isto, o .NET usaria as
-            // definições regionais do Windows, e em Portugal o separador
+            // CultureInfo.InvariantCulture: os BODs usam sempre "." como separador decimal (ex.: "5000.5"). Sem isto, o .NET usaria as definições regionais do Windows, e em Portugal o separador
             // decimal é a vírgula, o que podia ler os valores mal.
             var ehNumero = decimal.TryParse(
                 qtdTexto,
