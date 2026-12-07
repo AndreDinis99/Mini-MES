@@ -102,11 +102,47 @@ cd Mini-MES/bin/Debug/net10.0
 
 Os ficheiros da pasta `entrada` são copiados automaticamente para a pasta de execução em cada build (`CopyToOutputDirectory` no `.csproj`).
 
+## Treino de SQL
+
+A pasta `sql-treino/` tem scripts **T-SQL** para treinar consultas, numa base de dados de uma fábrica fictícia de fio de cobre. É uma base de dados **separada** da aplicação (`MesTreino`) e serve de preparação para a Fase 2.
+
+```
+Artigos ──< OrdensProducao ──< Operacoes ──< Confirmacoes
+                                   │
+                               Maquinas
+```
+
+| Ficheiro | Conteúdo | Estado |
+|---|---|---|
+| `01-criar-tabelas.sql` | Criação da base de dados e das tabelas | Em curso |
+| `02-inserir-dados.sql` | Dados fictícios de uma semana de produção | Por fazer |
+| `03-consultas.sql` | Consultas: SELECT, JOIN, GROUP BY... | Por fazer |
+
+**Como correr:**
+1. No Visual Studio, abrir o script e ligar ao servidor `(localdb)\MSSQLLocalDB` (botão **Conectar** na barra do editor).
+2. Selecionar o bloco a executar e carregar em `Ctrl+Shift+E` (sem nada selecionado, corre o ficheiro inteiro).
+3. Ver os dados: `SELECT * FROM NomeDaTabela;` ou, no **Pesquisador de Objetos do SQL Server**, botão direito na tabela → **Exibir Dados**.
+
+> ⚠️ Confirmar sempre na barra de baixo que a ligação é ao `(localdb)\MSSQLLocalDB` (base de dados local) antes de executar.
+
+**Progresso:**
+- [x] Base de dados `MesTreino`
+- [x] Tabela `Maquinas` (PK, `IDENTITY`, `UNIQUE`, `DEFAULT`)
+- [x] Tabela `Artigos` (com `CHECK` para o tipo de artigo)
+- [x] Tabela `OrdensProducao` (primeira **chave estrangeira**, para `Artigos`)
+- [ ] Tabela `Operacoes` (duas chaves estrangeiras: ordem e máquina)
+- [ ] Tabela `Confirmacoes`
+- [ ] Inserir dados fictícios
+- [ ] Exercícios de consulta (SELECT, JOIN, GROUP BY, casos de suporte)
+
+**Conceitos SQL treinados até agora:** `CREATE DATABASE`, `CREATE TABLE`, `INSERT`, `SELECT`, `JOIN`, chave primária (PK), chave estrangeira (FK), `IDENTITY`, `UNIQUE`, `NOT NULL`, `CHECK`, `DEFAULT`, tipos de dados (`INT`, `NVARCHAR`, `DECIMAL`, `DATE`, `BIT`).
+
 ## Tecnologias
 
 - **C#** / **.NET 10**
 - **LINQ to XML** (`System.Xml.Linq`) para ler os BODs
 - **Serilog** para logs na consola e em ficheiro
+- **SQL Server LocalDB** / **T-SQL** (treino de SQL)
 - **Visual Studio 2026**
 - **Git** / **GitHub**
 
@@ -115,6 +151,7 @@ Os ficheiros da pasta `entrada` são copiados automaticamente para a pasta de ex
 - [x] **Fase 1**: leitor de BODs com validação e logs
 - [x] Mensagens de erro claras em português
 - [x] Logs em ficheiro com **Serilog**
+- [ ] Treino de SQL (pasta `sql-treino/`), em curso
 - [ ] **Fase 2**: guardar as ordens em **SQL Server** com **Entity Framework Core**
 - [ ] **Fase 3**: **API REST** (ASP.NET Core) para os terminais dos operadores
 - [ ] **Fase 4**: simulador de máquina (Worker Service) com dados de produção e OEE
